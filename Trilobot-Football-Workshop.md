@@ -7,9 +7,26 @@
 ## Python Code
 - Flask app that serves a webpage.
 - Cmaera view
-- Buttons to drive the robot and more important to STOP the robt.
+- Buttons to drive the robot and more important to STOP the robot.
 - Buttons to activate the camera detection and football following mode.
 - Sliders to change the colour values of the colour detection.
+
+## Connecting to the Robot
+- SSH, open a CMD terminal and enter `ssh pi@trilo-XX` when XX is the number of the trilobot (look underneath).
+- If you get the message - enter yes.
+```
+The authenticity of host 'trilo-XX (XX.XX.X.XX)' can't be established.
+ED25519 key fingerprint is SHA256:1aswUc1chntI6vT6qnniEQS3xfmLTVYARnIefoVu1Gk.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])?
+```
+- Password is `Name1234`.
+- You are now connected to the trilobot.
+
+## Running python scripts
+- Once connected navigate to the trilobot football folder.
+- `cd trilobot_football/scripts`
+- Running the Flask web app `python app.py`
 
 ## HSV Colour Values
 - The colour values are in HSV values.
