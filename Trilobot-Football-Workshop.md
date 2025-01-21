@@ -27,6 +27,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 - Once connected navigate to the trilobot football folder.
 - `cd trilobot_football/scripts`
 - Running the Flask web app `python app.py`
+- In a web browser go to the URL `http://trilo-XX:5000`
 
 ## HSV Colour Values
 - The colour values are in HSV values.
