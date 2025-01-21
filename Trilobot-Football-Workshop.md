@@ -29,6 +29,11 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 - Running the Flask web app `python app.py`
 - In a web browser go to the URL `http://trilo-XX:5000`
 
+## Moving the Robot
+- Press the up, down, left, right and stop buttons on the screen.
+- Or using the AWSDX keys, W == forward, A == left, D == right, S == backward and X == stop
+- Speed slider adjusts the speed.
+
 ## HSV Colour Values
 - The colour values are in HSV values.
 - Instead of red, green, blue the values are hue, saturation and value.
