@@ -52,8 +52,8 @@ The web page should look like this.
 
 ## Ultrasonic Distance Sensor
 - The robot has an ultrasonic distance sensor on the front.
-
 - The code to get the distance is - `distance = self.tbot.read_distance(timeout=25, samples=3)`
+- Distance is in CM.
 
 ![image](https://github.com/user-attachments/assets/a5b3b7c3-8f8d-4075-b0e8-8cf59ecdfa52)
 
