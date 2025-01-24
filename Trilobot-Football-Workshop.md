@@ -30,7 +30,7 @@ The web page should look like this.
 
 ## Moving the Robot
 - Press the up, down, left, right and stop buttons on the screen.
-- Or using the AWSDX keys on the keyboard, W == forward, A == left, D == right, S == backward and X == stop.
+- Or using the WASDX keys on the keyboard, W == forward, A == left, S == backward, D == right and X == stop.
 - Speed slider adjusts the speed.
 
 ## Colour Detection
