@@ -4,13 +4,6 @@
 - RGB camera on the front.
 - LED lights on the underside.
 
-## Python Code
-- Flask app that serves a webpage.
-- Camera view
-- Buttons to drive the robot and more important to STOP the robot.
-- Buttons to activate the camera detection and football following mode.
-- Sliders to change the colour values of the colour detection.
-
 ## Connecting to the Robot
 - SSH, open a CMD terminal and enter `ssh pi@trilo-XX` when XX is the number of the trilobot (look underneath).
 - If you get the message - enter yes.
@@ -24,7 +17,8 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 - You are now connected to the trilobot.
 - You can also use VS code to connect to the trilbot follow these [instructions](https://github.com/jondave/trilobot_football/wiki/Visual-Studio-Code-Remote-Access).
 
-## Running python scripts
+## Running Python Scripts
+- The script runs a flask wep app with a camera view and buttons to move the robot and colour detection.
 - Once connected navigate to the trilobot football folder.
 - `cd trilobot_football/scripts`
 - Running the Flask web app `python app.py`
