@@ -5,7 +5,7 @@
 - LED lights on the underside.
 
 ## Connecting to the Robot
-- SSH, open a CMD terminal and enter `ssh pi@trilo-XX` when XX is the number of the trilobot (look underneath).
+- SSH, open a CMD terminal and enter `ssh pi@trilo-XX` where XX is the number of the trilobot (look underneath).
 - If you get the message - enter yes.
 ```
 The authenticity of host 'trilo-XX (XX.XX.X.XX)' can't be established.
