@@ -63,6 +63,15 @@ The web page should look like this.
 
 ![image](https://github.com/user-attachments/assets/a5b3b7c3-8f8d-4075-b0e8-8cf59ecdfa52)
 
+## Custom Code
+To run your own custom code put the code in the `custom_code` function and when the custom code button is pressed the function will run.
+
+```
+def custom_code(self):
+   ##### Add custom code in the function, when the custom code button is pressed this function will run
+   print("custom_code running")
+```
+
 ## Competition
 - Robot penalty shootout is the best of five shots.
 - The ball has one colour.
