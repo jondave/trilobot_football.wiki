@@ -18,7 +18,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 - You can also use VS code to connect to the trilbot follow these [instructions](https://github.com/jondave/trilobot_football/wiki/Visual-Studio-Code-Remote-Access).
 
 ## Running Python Scripts
-- The script runs a flask wep app with a camera view and buttons to move the robot and colour detection.
+- The script runs a flask web app with a camera view and buttons to move the robot and colour detection.
 - Once connected navigate to the trilobot football folder.
 - `cd trilobot_football/scripts`
 - Running the Flask web app `python app.py`
