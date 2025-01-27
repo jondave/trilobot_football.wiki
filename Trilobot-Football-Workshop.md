@@ -21,8 +21,10 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 
 ## Running Python Scripts
 - The script runs a flask web app with a camera view and buttons to move the robot and colour detection.
-- Once connected navigate to the trilobot football folder.
-- `cd trilobot_football/scripts`
+- - Once connected navigate to the trilobot football folder.
+- `cd trilobot_football`
+- First, get the latest code from Git Hub, run `git pull`.
+- Then navigate to `cd scripts/football`.
 - Running the Flask web app `python app.py`
 - In a web browser go to the URL `http://trilo-XX:5000`
 
