@@ -38,7 +38,7 @@ The web page should look like this.
 - Move the sliders for the colour values and the masks will change.
 
 ## Colour Following
-- The two football buttons on the web page enable and disable the colour following the robot will only follow one at once and follow the largest overlay set by the colour sliders.
+- The football and goal buttons on the web page enable and disable the colour following the robot will only follow one at once and follow the largest overlay set by the colour sliders.
 - NOTE: there is a slight buy where you need to press the football button and then the corresponding camera button for this to work.
 
 ## HSV Colour Values
