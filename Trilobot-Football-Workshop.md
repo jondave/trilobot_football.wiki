@@ -79,6 +79,7 @@ def custom_code(self):
 - The goal has one colour.
 
 3. Possession - colour detection round
+- 3/4 robots one colour ball.
 - How long can you keep the ball. 
 
 4. Penalty shootout - extra custom code round.
