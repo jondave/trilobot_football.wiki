@@ -70,7 +70,21 @@ def custom_code(self):
    print("custom_code running")
 ```
 
-## Competition
-- Robot penalty shootout is the best of five shots.
+## Competition - Three/Four Rounds
+1. Robot penalty shootout - teleop (manual) round.
+- Best of five shots.
+
+2. Penalty shootout - colour detection round. 
 - The ball has one colour.
 - The goal has one colour.
+
+3. Possession - colour detection round
+- How long can you keep the ball. 
+
+4. Penalty shootout - extra custom code round.
+- The ball has one colour.
+- The goal has one colour.
+
+### Points 
+- X point for hitting the ball. 
+- X point for scoring a goal.
