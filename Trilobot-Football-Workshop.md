@@ -83,10 +83,13 @@ def custom_code(self):
 - 3/4 robots one colour ball.
 - How long can you keep the ball. 
 
-4. Penalty shootout - extra custom code round.
+4. Extra Custom code round – 2 a side football or make it do something cool.
 - The ball has one colour.
 - The goal has one colour.
 
 ### Points 
-- X point for hitting the ball. 
-- X point for scoring a goal.
+- 1 point for scoring a goal.
+- Possession round
+- 5 points for most time
+- 3 points for 2nd 
+- 2 points for 3rd
