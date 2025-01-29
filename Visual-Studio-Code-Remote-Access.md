@@ -30,4 +30,4 @@ If Remote Explorer is not installed
 
 9. The code is in the folder `trilobot_football/scripts/football`.
 
-![image](https://github.com/LCAS/ROB1002/assets/6209386/3ea6c5b0-003a-40f7-b1e6-0cd04f013f2a)
+![image](https://github.com/user-attachments/assets/dce3cfc0-f527-481c-8407-cc695aa532f5)
