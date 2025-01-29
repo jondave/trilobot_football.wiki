@@ -63,6 +63,7 @@ The web page should look like this.
 
 ## Custom Code
 To run your own custom code put the code in the `custom_code` function and when the custom code button is pressed the function will run.
+To edit the Python file [connect to the robot using VS code](https://github.com/jondave/trilobot_football/wiki/Visual-Studio-Code-Remote-Access) or use nano.
 
 ```
 def custom_code(self):
