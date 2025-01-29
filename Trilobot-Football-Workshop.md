@@ -30,7 +30,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 
 The web page should look like this.
 
-![image](https://github.com/user-attachments/assets/9f8a37a2-8fb3-4cec-aebd-b03b6d298b36)
+![image](https://github.com/user-attachments/assets/4ea786d0-6a59-4ef5-bd18-11b2473680c9)
 
 ## Moving the Robot
 - Press the up, down, left, right and stop buttons on the screen.
